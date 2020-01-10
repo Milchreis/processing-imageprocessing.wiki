@@ -5,7 +5,7 @@ At first you create a new blank image with the dimensions form the original. Tha
 
 ```java
 int newx = horizonal ? (image.width - x) - 1 : x;
-int newy = vertical ? (image.height - y) - 1: y;
+int newy = vertical ? (image.height - y) - 1 : y;
 ```
 
 - [Sourcecode](https://github.com/Milchreis/processing-imageprocessing/blob/master/src/milchreis/imageprocessing/Flip.java)

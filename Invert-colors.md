@@ -11,3 +11,4 @@ This calculation is typically done for each color chanel. With [InvertColors](ht
 ```java
 InvertColorst.apply(PImage image, boolean red, boolean green, boolean blue)
 ```
+ * [Sourcecode](https://github.com/Milchreis/processing-imageprocessing/blob/master/src/milchreis/imageprocessing/InvertColors.java)

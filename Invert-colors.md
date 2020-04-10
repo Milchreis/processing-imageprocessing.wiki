@@ -1,3 +1,4 @@
+# How does it work?
 The algorithm for inverting the color is very simple. The inverted color is the difference of the maximum color value minus the current value. It's like the opppsite value of your color in color range. 
 
 ```
